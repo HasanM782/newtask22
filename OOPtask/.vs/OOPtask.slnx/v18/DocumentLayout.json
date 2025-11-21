@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hasan\\source\\repos\\OOPtask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|c:\\users\\hasan\\source\\repos\\ooptask\\ooptask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|solutionrelative:ooptask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|c:\\users\\hasan\\source\\repos\\ooptask\\ooptask\\weaponmag\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|solutionrelative:ooptask\\weaponmag\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|c:\\users\\hasan\\source\\repos\\ooptask\\ooptask\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|solutionrelative:ooptask\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|c:\\users\\hasan\\source\\repos\\ooptask\\ooptask\\employeelist\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|solutionrelative:ooptask\\employeelist\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|c:\\users\\hasan\\source\\repos\\ooptask\\ooptask\\hotelreservationsystem\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|solutionrelative:ooptask\\hotelreservationsystem\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|c:\\users\\hasan\\source\\repos\\ooptask\\ooptask\\hotelreservationsystem\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|solutionrelative:ooptask\\hotelreservationsystem\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|c:\\users\\hasan\\source\\repos\\ooptask\\ooptask\\exceptions\\notavailableexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B88089-DC5F-432E-9571-351910354B20}|OOPtask\\OOPtask.csproj|solutionrelative:ooptask\\exceptions\\notavailableexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Weapon.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\WeaponMag\\Weapon.cs",
+              "RelativeDocumentMoniker": "OOPtask\\WeaponMag\\Weapon.cs",
+              "ToolTip": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\WeaponMag\\Weapon.cs",
+              "RelativeToolTip": "OOPtask\\WeaponMag\\Weapon.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAYwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T14:38:12.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\HotelReservationSystem\\Room.cs",
+              "RelativeDocumentMoniker": "OOPtask\\HotelReservationSystem\\Room.cs",
+              "ToolTip": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\HotelReservationSystem\\Room.cs",
+              "RelativeToolTip": "OOPtask\\HotelReservationSystem\\Room.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T14:24:49.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\HotelReservationSystem\\Hotel.cs",
+              "RelativeDocumentMoniker": "OOPtask\\HotelReservationSystem\\Hotel.cs",
+              "ToolTip": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\HotelReservationSystem\\Hotel.cs",
+              "RelativeToolTip": "OOPtask\\HotelReservationSystem\\Hotel.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAADwvzYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T14:24:37.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "OOPtask\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "OOPtask\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T14:22:01.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NotAvailableException.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\Exceptions\\NotAvailableException.cs",
+              "RelativeDocumentMoniker": "OOPtask\\Exceptions\\NotAvailableException.cs",
+              "ToolTip": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\Exceptions\\NotAvailableException.cs",
+              "RelativeToolTip": "OOPtask\\Exceptions\\NotAvailableException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T14:21:45.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\EmployeeList\\Employee.cs",
+              "RelativeDocumentMoniker": "OOPtask\\EmployeeList\\Employee.cs",
+              "ToolTip": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\EmployeeList\\Employee.cs",
+              "RelativeToolTip": "OOPtask\\EmployeeList\\Employee.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T14:20:09.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\Program.cs",
+              "RelativeDocumentMoniker": "OOPtask\\Program.cs",
+              "ToolTip": "C:\\Users\\hasan\\source\\repos\\OOPtask\\OOPtask\\Program.cs",
+              "RelativeToolTip": "OOPtask\\Program.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAmwFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T14:17:16.642Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\hasan\source\repos\OOPtask\OOPtask\bin\Debug\net10.0\OOPtask.exe
+C:\Users\hasan\source\repos\OOPtask\OOPtask\bin\Debug\net10.0\OOPtask.deps.json
+C:\Users\hasan\source\repos\OOPtask\OOPtask\bin\Debug\net10.0\OOPtask.runtimeconfig.json
+C:\Users\hasan\source\repos\OOPtask\OOPtask\bin\Debug\net10.0\OOPtask.dll
+C:\Users\hasan\source\repos\OOPtask\OOPtask\bin\Debug\net10.0\OOPtask.pdb
+C:\Users\hasan\source\repos\OOPtask\OOPtask\obj\Debug\net10.0\OOPtask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hasan\source\repos\OOPtask\OOPtask\obj\Debug\net10.0\OOPtask.AssemblyInfoInputs.cache
+C:\Users\hasan\source\repos\OOPtask\OOPtask\obj\Debug\net10.0\OOPtask.AssemblyInfo.cs
+C:\Users\hasan\source\repos\OOPtask\OOPtask\obj\Debug\net10.0\OOPtask.csproj.CoreCompileInputs.cache
+C:\Users\hasan\source\repos\OOPtask\OOPtask\obj\Debug\net10.0\OOPtask.dll
+C:\Users\hasan\source\repos\OOPtask\OOPtask\obj\Debug\net10.0\refint\OOPtask.dll
+C:\Users\hasan\source\repos\OOPtask\OOPtask\obj\Debug\net10.0\OOPtask.pdb
+C:\Users\hasan\source\repos\OOPtask\OOPtask\obj\Debug\net10.0\OOPtask.genruntimeconfig.cache
+C:\Users\hasan\source\repos\OOPtask\OOPtask\obj\Debug\net10.0\ref\OOPtask.dll
